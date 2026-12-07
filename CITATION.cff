@@ -5,6 +5,8 @@ type: software
 authors:
   - family-names: Naidu
     given-names: Sharadh
+  - family-names: Mukherjee
+    given-names: Priyangshu
 repository-code: "https://github.com/SharadhNaidu/synapse-sr"
 url: "https://sharadhnaidu.github.io/synapse-sr/"
 license: CC0-1.0
