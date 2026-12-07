@@ -171,7 +171,7 @@ issue templates; pull requests follow the PR template checklist.
 ```bibtex
 @software{synapse_sr,
   title  = {synapse-sr: observation-consistent super-resolution of Sentinel-2 imagery},
-  author = {Naidu, Sharadh},
+  author = {Naidu, Sharadh and Mukherjee, Priyangshu},
   year   = {2026},
   url    = {https://github.com/SharadhNaidu/synapse-sr}
 }
