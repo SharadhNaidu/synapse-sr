@@ -8,7 +8,7 @@
 
 <h3 align="center">Sentinel-2 at 2 m, with every pixel accounted for</h3>
 
-<p align="center">By <a href="https://sharadh.blog/projects/#synapse-sr">Sharadh A Naidu</a></p>
+<p align="center">By <a href="https://sharadh.blog/projects/#synapse-sr"></a></p>
 
 <p align="center">
   <a href="https://pypi.org/project/synapse-sr/"><img src="https://img.shields.io/pypi/v/synapse-sr?color=black" alt="PyPI"></a>
