@@ -165,6 +165,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Report security issues privately per
 [ACCESSIBILITY.md](ACCESSIBILITY.md). Bug reports and feature requests use the
 issue templates; pull requests follow the PR template checklist.
 
+## Need Something Custom?
+
+If you are facing a similar Earth-observation or super-resolution problem, but SYNAPSE-SR isn't the right fit out of the box, reach out and we shall see how we can help you: [priyangshu.tech@gmail.com](mailto:priyangshu.tech@gmail.com).
+
 <details>
 <summary>Citation and acknowledgements</summary>
 
